@@ -15,3 +15,7 @@
 ## Git
 
 - Never change Git state unless the user explicitly requests the specific Git operation. Read-only Git operations are allowed; editing working-tree files does not authorize staging, committing, branching, checking out, stashing, resetting, rebasing, merging, or pushing.
+
+## Scripts
+
+- Mark runnable developer scripts as executable and invoke them directly rather than through a shell interpreter such as `sh`.
