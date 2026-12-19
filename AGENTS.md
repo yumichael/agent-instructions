@@ -15,4 +15,3 @@
 ## Git
 
 - Never change Git state unless the user explicitly requests the specific Git operation. Read-only Git operations are allowed; editing working-tree files does not authorize staging, committing, branching, checking out, stashing, resetting, rebasing, merging, or pushing.
-- In commit messages, describe code and test changes and omit validation results such as "tests passed"; leave validation status to CI.
