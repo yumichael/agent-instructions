@@ -15,6 +15,7 @@
 ## Git
 
 - Never change Git state unless the user explicitly requests the specific Git operation. Read-only Git operations are allowed; editing working-tree files does not authorize staging, committing, branching, checking out, stashing, resetting, rebasing, merging, or pushing.
+- Whenever pushing changes to an open PR, keep its title and description up to date.
 
 ## Scripts
 
