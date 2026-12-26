@@ -21,3 +21,7 @@
 ## Scripts
 
 - Mark runnable developer scripts as executable and invoke them directly rather than through a shell interpreter such as `sh`.
+
+## Implementation
+
+- When mirroring constants, contracts, or algorithms across files or languages, read the source-of-truth file first instead of relying on memory.
